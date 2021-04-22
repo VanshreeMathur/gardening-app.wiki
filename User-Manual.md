@@ -2,6 +2,7 @@
 * User can login to their account via their username and password.
 * They may request to sign-up if they do not hold an account.
 * This is the page that is first visible when the app is opened.
+  <img src="assets/Login.jpg" width="200"> <br>
 
 2. Sign-Up Page
 
