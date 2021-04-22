@@ -6,15 +6,15 @@ JavaScript-based framework for cross-platform mobile application development
 ### Visual Studio Code:
 1. Main development environment 
 
-2. AWS Amplify
-* We will utilize the Cognito and AppSync services from AWS to store and manage our data in the cloud
+### AWS Amplify
+1. We will utilize the Cognito and AppSync services from AWS to store and manage our data in the cloud
 
 ## APIs
 
 ### Victory (Graphs and Charts API)
 1. Used to display gardener statistics in graphs
 
-### Testing 
+## Testing 
 
 1. Expo CLI
 * A command-line application that acts as the interface between developer and Expo Client
