@@ -11,8 +11,8 @@
 3. Home Page
 * Users have the option to talk to Nourish via the Contact-Us Button. The button leads them here.
 * There are two options on the page:
-  * Harvest Data - See more info on 5.
-  * Display Statistics - See more info on 6.
+  * Harvest Data - See more info on 4.
+  * Display Statistics - See more info on 5.
 * Users have the option to log out of their account via the button at the bottom of the page -> leads them to log in.
 
 4. User-Posts Page
