@@ -21,6 +21,6 @@
 * The 'create post' button will tell them that the harvest data has been successfully recorded in our database.
 
 5. Statistics Page
-* Users come to this page when they press "Display Statistics" on the Home Page
+* Users come to this page when they press "Display Statistics" on the Home Page.
 * Users have the option to see crops unique to the user as well as crops grown by the Peterborough Community.
-* They can filter by product type vs quantity, product type vs size, and product type vs timeline
+* They can filter by product type vs quantity, product type vs size, and product type vs timeline.
