@@ -1,5 +1,3 @@
-# Mobile Application Development Framework
-
 ## React Native: 
 JavaScript-based framework for cross-platform mobile application development
 
